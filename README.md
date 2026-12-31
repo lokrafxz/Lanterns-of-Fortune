@@ -1,5 +1,5 @@
 # Lanterns-of-Fortune
-please check the description on modrinth
+please check the description on modrinth: [modrinth link](https://modrinth.com/resourcepack/lanterns-of-fortune)
 # 如何构建
 ## 你需要准备
 
